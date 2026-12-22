@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="ukrpolice"
+version="1.0.0"
+displayName="Поліція України"
+description='''Поліцейські та цивільні авто з українськими номерами і форма поліції.'''
+[[dependencies.ukrpolice]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ukrpolice]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,14 @@
+{
+ "itemGroup.ukrpolice": "Поліція України",
+ "entity.ukrpolice.car": "Автомобіль",
+ "item.ukrpolice.police_sedan": "Поліцейський седан",
+ "item.ukrpolice.police_suv": "Поліцейський позашляховик",
+ "item.ukrpolice.police_van": "Поліцейський мікроавтобус",
+ "item.ukrpolice.civil_sedan": "Цивільний седан",
+ "item.ukrpolice.civil_suv": "Цивільний позашляховик",
+ "item.ukrpolice.civil_van": "Цивільний мікроавтобус",
+ "item.ukrpolice.police_cap": "Поліцейський кашкет",
+ "item.ukrpolice.police_jacket": "Поліцейська куртка",
+ "item.ukrpolice.police_trousers": "Поліцейські штани",
+ "item.ukrpolice.police_boots": "Поліцейські черевики"
+}
